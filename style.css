@@ -457,12 +457,16 @@
 .elementor-8
   .elementor-element.elementor-element-54d8e46f
   .elementor-heading-title {
-  color: #10ac84;
-  font-family: "Bold desc", Sans-serif;
-  font-size: 35px;
-  font-weight: 700;
-  text-transform: capitalize;
-  letter-spacing: 1px;
+  color: #effafe;
+  font-family: "Titan One", Sans-serif;
+  font-size: 43px;
+  font-weight: 600;
+  text-transform: uppercase;
+  -webkit-text-stroke-width: 1px;
+  stroke-width: 1px;
+  -webkit-text-stroke-color: #d35400;
+  stroke: #e67e22;
+  text-shadow: 0px 5px 0px #f39c12;
 }
 
 .elementor-8
